@@ -30,19 +30,19 @@ Is project mein maine **Zomato Delivery Dataset** (45,584 raw rows) ko clean aur
 
 ## Visualizations
 ### 1. Peak Hours (Order Demand by Hour)
-![Peak Hours](images/peak_hours.png)
+![Peak Hours](Images/peak_hours.png)
 
 ### 2. Traffic Density vs Delivery Time
-![Traffic vs Time](images/traffic_vs_time.png)
+![Traffic vs Time](Images/traffic_vs_time.png)
 
 ### 3. Weather Conditions vs Delivery Time
-![Weather vs Time](images/weather_vs_time.png)
+![Weather vs Time](Images/weather_vs_time.png)
 
 ### 4. Multiple Deliveries vs Delivery Time
-![Multiple Deliveries vs Time](images/multiple_deliveries_vs_time.png)
+![Multiple Deliveries vs Time](Images/multiple_deliveries_vs_time.png)
 
 ### 5. Festival Impact on Delivery Time
-![Festival vs Time](images/festival_vs_time.png)
+![Festival vs Time](Images/festival_vs_time.png)
 
 ### 6. Distance vs Delivery Time
-![Distance vs Time](images/distance_vs_time.png)
+![Distance vs Time](Images/distance_vs_time.png)
